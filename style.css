@@ -120,13 +120,13 @@ h3 {
 }
 
 .tags span {
-  padding: 7px 17px;
+  padding: 8px 18px;
   background: white;
   border: 1px solid #dce3eb;
   border-radius: 30px;
   color: #50647c;
   font-size: 14px;
-  transition: all 0.3s;
+  transition: all 0.3s ease;
 }
 
 .tags span:hover {
@@ -255,4 +255,14 @@ main section.show {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* A/B Test A：技能標籤雲 */
+.skill-tag {
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.skill-tag:hover {
+    transform: translateY(-3px);
+    background-color: #dce6f1;
 }
