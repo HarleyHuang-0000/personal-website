@@ -48,7 +48,7 @@ section {
   max-width: 1000px;
   margin: auto;
   padding: 90px 30px;
-  scroll-margin-top: 70px;
+  scroll-margin-top: 85px;
 }
 
 h2 {
@@ -221,7 +221,7 @@ footer {
   }
 
   #home h1 {
-    font-size: 34px;
+    font-size: 30px;
   }
 
   h2 {
