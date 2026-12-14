@@ -61,6 +61,8 @@ I chose Version A and merged it into `main`.
 
 The tag cloud presents the skills clearly without suggesting that the visual lengths represent objective skill scores. Version B was kept as an unmerged Pull Request for comparison.
 
+The Pull Request for Version B was kept open and was not merged.
+
 ## Technologies Used
 
 - HTML
@@ -73,3 +75,4 @@ The tag cloud presents the skills clearly without suggesting that the visual len
 
 The website is deployed using GitHub Pages.
 
+Website URL: https://harleyhuang-0000.github.io/personal-website/
